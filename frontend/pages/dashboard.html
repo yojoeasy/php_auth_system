@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Auth System</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard">
+            <div class="logo">
+                <h1>🏠 Dashboard</h1>
+                <p>Welcome to your account</p>
+            </div>
+            
+            <div class="user-info">
+                <h2>Welcome, <span id="username-display"></span>!</h2>
+                <p>Email: <span id="email-display"></span></p>
+                <p>Account Status: <span style="color: #28a745;">✓ Verified</span></p>
+                <p>Last Login: <span id="login-time">Just now</span></p>
+            </div>
+            
+            <div style="margin: 30px 0;">
+                <h3>Account Actions</h3>
+                <div class="actions">
+                    <button id="home-btn" class="btn">Home</button>
+                    <button id="logout-btn" class="btn btn-danger">Logout</button>
+                </div>
+            </div>
+            
+            <div style="margin-top: 30px; padding: 20px; background: #f8f9fa; border-radius: 5px;">
+                <h4>Account Information</h4>
+                <p style="margin: 10px 0;">This is a demo dashboard. In a real application, you would see:</p>
+                <ul style="text-align: left; margin-left: 20px;">
+                    <li>Profile settings</li>
+                    <li>Security options</li>
+                    <li>Activity history</li>
+                    <li>Notification preferences</li>
+                </ul>
+            </div>
+            
+            <div class="links" style="margin-top: 20px;">
+                <p><a href="index.html">← Back to Home</a></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="../js/auth.js"></script>
+</body>
+</html>

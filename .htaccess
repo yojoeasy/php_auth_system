@@ -1,0 +1,31 @@
+# Enable rewrite engine
+RewriteEngine On
+
+# Set base directory (adjust if your project is in a subdirectory)
+RewriteBase /auth-system/
+
+# Prevent directory listing
+Options -Indexes
+
+# Frontend pages - allow direct access
+RewriteRule ^frontend/ - [L]
+
+# Backend API - allow direct access
+RewriteRule ^backend/api/ - [L]
+
+# Redirect all other requests to index
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.php [L]
+
+# Security headers
+Header set X-Content-Type-Options "nosniff"
+Header set X-Frame-Options "SAMEORIGIN"
+Header set X-XSS-Protection "1; mode=block"
+
+# PHP settings (if allowed)
+<IfModule mod_php7.c>
+    php_flag display_errors off
+    php_value upload_max_filesize 10M
+    php_value post_max_size 10M
+</IfModule>
